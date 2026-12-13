@@ -1,4 +1,3 @@
-
 # Samuel Emad
 
 **Computer Science Student · Backend Engineering · Systems Software**
@@ -18,7 +17,7 @@ My broader interests extend to systems programming, programming languages, and t
 **Relational Databases:** PostgreSQL · SQL Server  
 **Analytical Databases & Warehousing:** ClickHouse · Amazon Redshift (introductory)  
 **Object Storage:** S3-compatible storage (SILO)  
-**Cloud:** AWS  
+**Cloud & Certifications:** AWS · AWS Certified Cloud Practitioner (CLF-C02)  
 **Currently Learning:** Go · Rust
 
 ## Education & Training
